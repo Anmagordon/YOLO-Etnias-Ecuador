@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+.env/
+*.egg-info/
+
+# Archivos de PyCharm
+.idea/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Modelos pesados
+*.pt
+*.onnx

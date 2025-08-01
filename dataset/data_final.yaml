@@ -1,0 +1,10 @@
+path: dataset final
+train: train/images
+val: val/images
+
+names: 
+  0: Montubio
+  1: Shuar
+  2: Salasaka
+  3: Tsachila
+  4: Waorani
